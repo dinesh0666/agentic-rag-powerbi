@@ -1,0 +1,21 @@
+client:
+  name: "Retail Co"
+  domain: |
+    Retail analytics for a multi-channel retail business.
+    Key metrics: sales, gross margin, inventory turnover, customer lifetime value.
+    Primary tables: Sales, Products, Customers, Stores, Calendar.
+
+powerbi:
+  workspace_id: "<YOUR_WORKSPACE_ID>"
+  dataset_id: "<YOUR_DATASET_ID>"
+
+visualization:
+  default_chart_type: "bar"
+  color_scheme: "plotly"
+  enable_interactive: true
+
+custom_instructions: |
+  - Fiscal year starts in February.
+  - Currency is USD.
+  - "Same store sales" excludes stores opened less than 12 months ago.
+  - YoY comparisons should use the same calendar period from the prior year.

@@ -1,0 +1,22 @@
+client:
+  name: "Finance Co"
+  domain: |
+    Financial analytics for a B2B SaaS company.
+    Key metrics: ARR, MRR, churn rate, NRR, CAC, LTV, burn rate.
+    Primary tables: Subscriptions, Customers, Invoices, Payments, Expenses, Calendar.
+
+powerbi:
+  workspace_id: "<YOUR_WORKSPACE_ID>"
+  dataset_id: "<YOUR_DATASET_ID>"
+
+visualization:
+  default_chart_type: "line"
+  color_scheme: "plotly"
+  enable_interactive: true
+
+custom_instructions: |
+  - ARR = Annual Recurring Revenue.
+  - MRR = Monthly Recurring Revenue.
+  - Cohort analysis should group customers by their first payment month.
+  - Churn is defined as a subscription not renewed within 30 days of expiry.
+  - Currency is USD; all amounts in thousands unless otherwise stated.

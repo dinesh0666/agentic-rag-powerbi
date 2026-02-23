@@ -1,0 +1,50 @@
+# Environment
+.env
+*.env
+
+# Client config (contains workspace/dataset IDs)
+configs/client_config.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Schema embedding cache
+.schema_cache.npz
+.schema_meta.json
+
+# SQLite chat history
+*.db
+data/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/settings.json
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+logs/
+
+# Secrets
+*.pem
+*.key
+service-account.json
