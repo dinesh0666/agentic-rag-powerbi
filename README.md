@@ -4,9 +4,6 @@
 > powered by a **LangGraph ReAct agent**, multi-LLM support, and **Plotly auto-visualization**.
 
 Ask questions in plain English. The agent figures out the right DAX, runs it against your Power BI dataset via the REST API, and returns a chart + narrative — no manual query writing, no .NET, no XMLA.
-
-Mirrors the architecture of [agentic-rag-bq-chat-app](https://github.com/dinesh0666/agentic-rag-bq-chat-app) but replaces BigQuery with the **Microsoft Power BI REST API + DAX**.
-
 ---
 
 ## Demo
