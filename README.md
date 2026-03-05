@@ -9,6 +9,16 @@ Mirrors the architecture of [agentic-rag-bq-chat-app](https://github.com/dinesh0
 
 ---
 
+## Demo
+
+<p align="center">
+  <img src="assets/demo.gif" alt="PowerBI Agentic RAG Demo" width="100%">
+</p>
+
+> Ask a question → agent searches schema → writes DAX → executes on Power BI → auto-visualizes with Plotly — all in seconds.
+
+---
+
 ## Features
 
 | | |
